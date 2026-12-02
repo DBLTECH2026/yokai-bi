@@ -1,0 +1,13 @@
+{
+ "titulo": "Caddy",
+ "pasos": [
+  {"cwd": "/opt/yokai-bi", "ver": "cat caddy/yokai-bi.caddy",
+   "correr": "grep -v '^#' caddy/yokai-bi.caddy | sed '/^$/d'"},
+  {"cwd": "/opt/yokai-bi", "ver": "cp caddy/yokai-bi.caddy /opt/caddy-extra/ && docker exec sirac-caddy-1 caddy reload --config /etc/caddy/Caddyfile",
+   "correr": "cp caddy/yokai-bi.caddy /opt/caddy-extra/ && docker exec sirac-caddy-1 caddy reload --config /etc/caddy/Caddyfile 2>&1 | grep -o '\"msg\":\"[^\"]*\"' | head -3"},
+  {"cwd": "/opt/yokai-bi", "ver": "curl -sI https://yokai.dbltech.tech | head -1",
+   "correr": "for i in $(seq 1 30); do r=$(curl -sI https://yokai.dbltech.tech 2>/dev/null | head -1); [ -n \"$r\" ] && break; sleep 3; done; echo \"$r\""},
+  {"cwd": "/opt/yokai-bi", "ver": "curl -s https://yokai.dbltech.tech/api/salud",
+   "correr": "curl -s https://yokai.dbltech.tech/api/salud; echo"}
+ ]
+}

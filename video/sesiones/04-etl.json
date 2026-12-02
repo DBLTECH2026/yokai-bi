@@ -1,0 +1,9 @@
+{
+ "titulo": "ETL",
+ "pasos": [
+  {"host": "pc", "ver": "python -m pytest etl -q",
+   "correr": "python -m pytest etl -q -p no:anyio 2>&1 | grep -v -i warning | grep -v '^$' | tail -2"},
+  {"host": "pc", "ver": "python -m etl.correr --cargar",
+   "correr": "PYTHONIOENCODING=utf-8 python -u -m etl.correr --cargar"}
+ ]
+}

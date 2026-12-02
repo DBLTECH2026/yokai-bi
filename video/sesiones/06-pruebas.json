@@ -1,0 +1,7 @@
+{
+ "titulo": "Pruebas de la API",
+ "pasos": [
+  {"host": "pc", "ver": "cd api && ./mvnw test | grep -E 'Tests run|BUILD'",
+   "correr": "cd api && ./mvnw -B test 2>&1 | grep -E 'Tests run:|BUILD' | sed 's/^\\[INFO\\] //; s/^\\[WARNING\\] //'"}
+ ]
+}

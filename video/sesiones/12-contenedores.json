@@ -1,0 +1,19 @@
+{
+ "titulo": "Cada contenedor",
+ "pasos": [
+  {"cwd": "/opt/yokai-bi", "ver": "docker compose ps",
+   "correr": "docker compose ps --format 'table {{.Service}}\t{{.Image}}\t{{.Status}}'"},
+  {"cwd": "/opt/yokai-bi", "ver": "source .env && URI=\"mongodb://$MONGO_USUARIO:$MONGO_CLAVE@localhost/yokai_bi?authSource=admin\"",
+   "solo_ver": true},
+  {"cwd": "/opt/yokai-bi", "ver": "docker compose exec mongo mongosh \"$URI\" --eval 'db.yokai.countDocuments()'",
+   "correr": "set -a; . ./.env; set +a; URI=\"mongodb://$MONGO_USUARIO:$MONGO_CLAVE@localhost/yokai_bi?authSource=admin\"; docker compose exec -T mongo mongosh \"$URI\" --quiet --eval 'db.yokai.countDocuments()'"},
+  {"cwd": "/opt/yokai-bi", "ver": "docker compose exec mongo mongosh \"$URI\" --eval 'db.yokai.countDocuments({ juego: \"YW3\", rango: \"S\" })'",
+   "correr": "set -a; . ./.env; set +a; URI=\"mongodb://$MONGO_USUARIO:$MONGO_CLAVE@localhost/yokai_bi?authSource=admin\"; docker compose exec -T mongo mongosh \"$URI\" --quiet --eval 'db.yokai.countDocuments({ juego: \"YW3\", rango: \"S\" })'"},
+  {"cwd": "/opt/yokai-bi", "ver": "docker compose logs api | grep Started",
+   "correr": "docker compose logs --no-log-prefix api | grep Started"},
+  {"cwd": "/opt/yokai-bi", "ver": "docker compose exec web wget -qO- http://api:8080/api/salud",
+   "correr": "docker compose exec -T web wget -qO- http://api:8080/api/salud; echo"},
+  {"cwd": "/opt/yokai-bi", "ver": "docker compose exec web cat /etc/nginx/conf.d/default.conf",
+   "correr": "docker compose exec -T web cat /etc/nginx/conf.d/default.conf | sed -n '1,13p'"}
+ ]
+}
