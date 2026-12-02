@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yo-kai BI · Inteligencia de Negocios</title>
+  <link rel="icon" href="img/favicon.svg">
+  <link rel="stylesheet" href="estilo.css?v=__VERSION__">
+</head>
+<body>
+<div id="app">
+  <header class="barra">
+    <div class="marca">
+      <span class="logo-bi"><i data-lucide="chart-no-axes-combined"></i></span>
+      <b class="marca-nombre">Yo-kai</b>
+      <span class="chip-bi">BI</span>
+    </div>
+    <nav class="pestanas" role="tablist">
+      <button data-tab="resumen" class="activa"><i data-lucide="layout-dashboard"></i>Resumen</button>
+      <button data-tab="versus"><i data-lucide="git-compare-arrows"></i>YW1 vs YW3</button>
+      <button data-tab="yokai"><i data-lucide="layout-grid"></i>Yo-kai</button>
+      <button data-tab="hallazgos"><i data-lucide="lightbulb"></i>Hallazgos</button>
+    </nav>
+    <div class="barra-der">
+      <span id="chip-mongo" class="chip-mongo" title="Base de datos"><i data-lucide="database"></i><span></span></span>
+    </div>
+  </header>
+
+  <!-- Filtros múltiples: se combinan entre sí y quedan en la URL -->
+  <section class="filtros-barra" aria-label="Filtros">
+    <div class="filtros-fila">
+      <span class="filtros-titulo"><i data-lucide="sliders-horizontal"></i>Filtros</span>
+      <div class="filtro" data-filtro="juegos"><button class="filtro-boton"><i data-lucide="gamepad-2"></i>Juego<span class="cuenta"></span><i data-lucide="chevron-down"></i></button><div class="menu" hidden></div></div>
+      <div class="filtro" data-filtro="tribus"><button class="filtro-boton"><i data-lucide="shield"></i>Tribu<span class="cuenta"></span><i data-lucide="chevron-down"></i></button><div class="menu" hidden></div></div>
+      <div class="filtro" data-filtro="rangos"><button class="filtro-boton"><i data-lucide="crown"></i>Rango<span class="cuenta"></span><i data-lucide="chevron-down"></i></button><div class="menu" hidden></div></div>
+      <div class="filtro" data-filtro="elementos"><button class="filtro-boton"><i data-lucide="flame"></i>Elemento<span class="cuenta"></span><i data-lucide="chevron-down"></i></button><div class="menu" hidden></div></div>
+      <div class="filtro" data-filtro="comidas"><button class="filtro-boton"><i data-lucide="utensils"></i>Comida<span class="cuenta"></span><i data-lucide="chevron-down"></i></button><div class="menu" hidden></div></div>
+      <div class="filtro filtro-rapido" data-filtro="rapidos"><button class="filtro-boton rapido"><i data-lucide="sparkles"></i>Filtros rápidos<i data-lucide="chevron-down"></i></button><div class="menu" hidden></div></div>
+      <button id="limpiar" class="limpiar" hidden><i data-lucide="x"></i>Limpiar</button>
+    </div>
+    <div id="activos" class="activos" hidden></div>
+  </section>
+
+  <main>
+    <!-- RESUMEN -->
+    <section data-panel="resumen" class="panel">
+      <div class="titulo">
+        <span class="titulo-ilus"><i data-lucide="layout-dashboard"></i></span>
+        <div>
+          <h2 id="titulo-resumen">Resumen</h2>
+          <p class="suave">Yo-kai Watch 1 y Yo-kai Watch 3 · tribus, rangos, comidas y zonas</p>
+        </div>
+      </div>
+
+      <div id="kpis" class="kpis"></div>
+
+      <div>
+        <h3 class="seccion"><i data-lucide="sparkles"></i>Destacados <span class="nota-inline">Toca uno para filtrar por él</span></h3>
+        <div id="destacados" class="destacados"></div>
+      </div>
+
+      <div class="grilla g2" id="tribus-tarjetas">
+        <article class="tarjeta" data-juego="YW1">
+          <h3><i data-lucide="shield"></i>¿Qué tribu es la más fuerte? · Yo-kai Watch 1</h3>
+          <p class="nota">Promedio de la suma de sus 5 estadísticas · sin jefes · toca una barra para filtrar</p>
+          <div class="lienzo"><canvas id="g-tribus-YW1"></canvas></div>
+        </article>
+        <article class="tarjeta" data-juego="YW3">
+          <h3><i data-lucide="shield"></i>¿Qué tribu es la más fuerte? · Yo-kai Watch 3</h3>
+          <p class="nota">YW3 usa otra escala de estadísticas: no se compara el número con YW1</p>
+          <div class="lienzo"><canvas id="g-tribus-YW3"></canvas></div>
+        </article>
+      </div>
+
+      <div class="grilla g2">
+        <article class="tarjeta">
+          <h3><i data-lucide="crown"></i>¿Cómo se reparten los rangos?</h3>
+          <div class="leyenda"><span><i class="cuadro yw1"></i>Yo-kai Watch 1</span><span><i class="cuadro yw3"></i>Yo-kai Watch 3</span></div>
+          <div class="lienzo"><canvas id="g-rangos"></canvas></div>
+        </article>
+        <article class="tarjeta">
+          <h3><i data-lucide="flame"></i>Elementos</h3>
+          <p class="nota">Yo-kai por elemento · toca una barra para filtrar</p>
+          <div class="lienzo"><canvas id="g-elementos"></canvas></div>
+        </article>
+      </div>
+
+      <div class="grilla g2">
+        <article class="tarjeta">
+          <h3><i data-lucide="utensils"></i>¿Qué comida conviene llevar?</h3>
+          <p class="nota">Cuántos Yo-kai tienen esa comida favorita · toca una barra para filtrar</p>
+          <div class="lienzo alto"><canvas id="g-comidas"></canvas></div>
+        </article>
+        <article class="tarjeta">
+          <h3><i data-lucide="map-pin"></i>¿En qué zona aparecen más?</h3>
+          <p class="nota">Yo-kai distintos que se consiguen en cada zona (top 10)</p>
+          <div class="lienzo alto"><canvas id="g-zonas"></canvas></div>
+        </article>
+      </div>
+
+      <article class="tarjeta">
+        <h3><i data-lucide="swords"></i>Los más fuertes</h3>
+        <p class="nota">Top 5 por suma de estadísticas, en cada juego</p>
+        <div id="top" class="top-juegos"></div>
+      </article>
+
+      <article class="tarjeta">
+        <h3><i data-lucide="route"></i>¿Cómo se consiguen?</h3>
+        <p class="nota">Métodos que no son una zona del mapa: fusión, código QR, evolución, Crank-a-kai…</p>
+        <table class="mini" id="t-metodos"></table>
+      </article>
+    </section>
+
+    <!-- YW1 vs YW3 -->
+    <section data-panel="versus" class="panel" hidden>
+      <div class="titulo">
+        <span class="titulo-ilus"><i data-lucide="git-compare-arrows"></i></span>
+        <div>
+          <h2>¿Qué cambió entre Yo-kai Watch 1 y Yo-kai Watch 3?</h2>
+          <p class="suave" id="versus-nota">Se comparan siempre los dos juegos, con los demás filtros aplicados</p>
+        </div>
+      </div>
+      <div id="versus" class="versus"></div>
+      <div class="grilla g2">
+        <article class="tarjeta">
+          <h3><i data-lucide="crown"></i>% de Yo-kai de rango S</h3>
+          <div class="lienzo bajo"><canvas id="g-versus-s"></canvas></div>
+        </article>
+        <article class="tarjeta">
+          <h3><i data-lucide="merge"></i>Solo se consiguen por fusión</h3>
+          <div class="lienzo bajo"><canvas id="g-versus-fusion"></canvas></div>
+        </article>
+      </div>
+      <article class="tarjeta sin-relleno">
+        <table class="tabla" id="t-versus"></table>
+      </article>
+      <p class="aviso-escala">Las estadísticas de YW3 van en otra escala (unas 6,5 veces más altas): se comparan posiciones, no números.</p>
+    </section>
+
+    <!-- YO-KAI -->
+    <section data-panel="yokai" class="panel" hidden>
+      <div class="filtros">
+        <label class="campo buscar"><i data-lucide="search"></i><input id="buscar" type="search" placeholder="Buscar por nombre"></label>
+        <span id="total-yokai" class="suave"></span>
+      </div>
+      <div id="galeria" class="galeria"></div>
+      <div id="galeria-vacia" class="vacio" hidden><i data-lucide="search-x"></i><p>Sin resultados</p></div>
+      <div class="paginas">
+        <button id="pag-ant" class="icono-boton"><i data-lucide="chevron-left"></i></button>
+        <span id="pag-num"></span>
+        <button id="pag-sig" class="icono-boton"><i data-lucide="chevron-right"></i></button>
+      </div>
+    </section>
+
+    <!-- HALLAZGOS -->
+    <section data-panel="hallazgos" class="panel" hidden>
+      <div class="hallazgos-cabecera">
+        <span class="titulo-ilus"><i data-lucide="lightbulb"></i></span>
+        <div>
+          <h2>Lo que dicen los datos</h2>
+          <p class="suave" id="hallazgos-filtros"></p>
+        </div>
+      </div>
+      <div id="hallazgos" class="hallazgos"></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    Inteligencia de Negocios 2026 · Alonso Díaz Gutiérrez · Eduardo Rivera López · Frank López Carbajal · Luis López Lapa · MongoDB + Spring Boot<br>
+    <span class="credito"><i data-lucide="copyright"></i>Yo-kai Watch, sus imágenes y textos © Level-5 · uso académico · datos de yokaidex (MIT) · imágenes vía Yo-kai Watch Wiki</span>
+  </footer>
+</div>
+
+<div id="tip" class="tip" hidden></div>
+
+<script src="vendor/chart.umd.min.js"></script>
+<script src="vendor/lucide.min.js"></script>
+<script src="config.js?v=__VERSION__"></script>
+<script src="app.js?v=__VERSION__"></script>
+</body>
+</html>

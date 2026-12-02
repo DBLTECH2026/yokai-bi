@@ -1,0 +1,15 @@
+datos/*.json
+!datos/muestra/
+.env
+*.env
+.env.local
+api/target/
+__pycache__/
+.pytest_cache/
+etl/cache/
+video/crudo/
+video/voz/
+video/salida/
+video/*.mp4
+.idea/
+*.log

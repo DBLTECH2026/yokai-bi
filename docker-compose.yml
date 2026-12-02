@@ -1,0 +1,53 @@
+# Yo-kai BI en el VPS: tres contenedores (cliente-servidor + base de datos).
+#   mongo -> la base de datos (MongoDB 8)
+#   api   -> el servidor (Spring Boot, Java 21)
+#   web   -> el cliente (HTML + JavaScript servido por nginx, que reenvía /api al servidor)
+# El SSL y el dominio los pone el Caddy que ya corre en el VPS (red sirac_default).
+name: yokai-bi
+
+services:
+  mongo:
+    image: mongo:8.0
+    restart: unless-stopped
+    command: ["--wiredTigerCacheSizeGB", "0.25"]
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_USUARIO}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_CLAVE}
+    volumes:
+      - mongo_datos:/data/db
+    ports:
+      - "127.0.0.1:27019:27017"   # solo dentro del VPS: Compass entra por túnel SSH
+    networks: [interna]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build: ./api
+    restart: unless-stopped
+    mem_limit: 512m
+    environment:
+      MONGO_URI: mongodb://${MONGO_USUARIO}:${MONGO_CLAVE}@mongo:27017/yokai_bi?authSource=admin
+    depends_on:
+      mongo:
+        condition: service_healthy
+    networks: [interna]
+
+  web:
+    build: ./web
+    restart: unless-stopped
+    depends_on: [api]
+    networks:
+      interna: {}
+      sirac_default:
+        aliases: [yokai-bi-web]
+
+volumes:
+  mongo_datos:
+
+networks:
+  interna: {}
+  sirac_default:
+    external: true

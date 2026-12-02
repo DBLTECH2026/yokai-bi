@@ -1,0 +1,2113 @@
+[
+ {
+  "_id": "YW1-001",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 1,
+  "nombre": "Pandle",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/pandle.png",
+  "descripcion": "A careless Yo-kai who enters battle wearing only a loincloth...and a pan...on his head. Try not to take after him so much.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "E",
+  "elemento": "Fuego",
+  "debilidad": "Agua",
+  "comida": "Onigiris",
+  "stats": {
+   "pv": 29,
+   "fue": 27,
+   "esp": 19,
+   "def": 17,
+   "vel": 26
+  },
+  "totalStats": 118,
+  "habilidad": {
+   "nombre": "Careless",
+   "descripcion": "Prone to be dealtcritical attacks."
+  },
+  "ataque": {
+   "nombre": "Pesky Poke",
+   "poder": "15 to 67"
+  },
+  "tecnica": {
+   "nombre": "Fire",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Pointy Toothpick",
+   "poder": "18x5",
+   "descripcion": "Pokes his foes with his beloved toothpick."
+  },
+  "lugares": [
+   "Blossom Heights - Secret Byway",
+   "Blossom Heights - Old Mansion Attic",
+   "Blossom Heights - Objects",
+   "Mt.Wildwood - Crank-a-kai - Red Coin"
+  ],
+  "zonas": [
+   "Blossom Heights",
+   "Monte Wildwood"
+  ],
+  "metodos": [
+   "Crank-a-kai"
+  ],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW1-002",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 2,
+  "nombre": "Undy",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/undy.png",
+  "descripcion": "Having abandoned the pan, Undy is pretty much bare to the world. That aside, you won't ever see him wince or bruise.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "C",
+  "elemento": "Fuego",
+  "debilidad": "Agua",
+  "comida": "Onigiris",
+  "stats": {
+   "pv": 36,
+   "fue": 33,
+   "esp": 21,
+   "def": 18,
+   "vel": 30
+  },
+  "totalStats": 138,
+  "habilidad": {
+   "nombre": "Careless",
+   "descripcion": "Prone to be dealtcritical attacks."
+  },
+  "ataque": {
+   "nombre": "Pointy Pokes",
+   "poder": "12x3 to 26x3"
+  },
+  "tecnica": {
+   "nombre": "Fire",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Toothpick Rainfall",
+   "poder": "20x7",
+   "descripcion": "Pokes his foes very hard with his beloved toothpick."
+  },
+  "lugares": [
+   "Shopper's Row - Tranquility Apts. - B-102",
+   "Shopper's Row - Tranquility Apts. - C-301",
+   "Evolve Pandle at Level 18."
+  ],
+  "zonas": [
+   "Shopper's Row"
+  ],
+  "metodos": [
+   "Evolución"
+  ],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW1-003",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 3,
+  "nombre": "Tanbo",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/tanbo.png",
+  "descripcion": "A Yo-kai that is always first to the battle! With no clothes to slow him down, he shows up early and always has a nice tan.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "B",
+  "elemento": "Tierra",
+  "debilidad": "Viento",
+  "comida": "Onigiris",
+  "stats": {
+   "pv": 43,
+   "fue": 36,
+   "esp": 24,
+   "def": 18,
+   "vel": 30
+  },
+  "totalStats": 151,
+  "habilidad": {
+   "nombre": "Careless",
+   "descripcion": "Prone to be dealtcritical attacks."
+  },
+  "ataque": {
+   "nombre": "Pointy Pokes",
+   "poder": "12x3 to 26x3"
+  },
+  "tecnica": {
+   "nombre": "Pebble",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Gutsy Cut",
+   "poder": "155 to 232",
+   "descripcion": "Cuts into a single foe with confidence and for high damage."
+  },
+  "lugares": [
+   "Blossom Heights - Objects"
+  ],
+  "zonas": [
+   "Blossom Heights"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW1-004",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 4,
+  "nombre": "Cutta-nah",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/cutta-nah.png",
+  "descripcion": "A lazy katana Yo-kai who can drain all of your motivation. He's strangely sharp for being so lazy.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "E",
+  "elemento": "Viento",
+  "debilidad": "Hielo",
+  "comida": "Jugos",
+  "stats": {
+   "pv": 27,
+   "fue": 26,
+   "esp": 20,
+   "def": 23,
+   "vel": 21
+  },
+  "totalStats": 117,
+  "habilidad": {
+   "nombre": "Bladed Body",
+   "descripcion": "Body deals damage toall foes who attack it."
+  },
+  "ataque": {
+   "nombre": "Double Slice",
+   "poder": "18x2 to 39x2"
+  },
+  "tecnica": {
+   "nombre": "Whirlwind",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Halfhearted Chop",
+   "poder": "20x5",
+   "descripcion": "Slices his opponents while lolling around."
+  },
+  "lugares": [
+   "Mt. Wildwood - Abandoned Tunnel West"
+  ],
+  "zonas": [
+   "Monte Wildwood"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW1-005",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 5,
+  "nombre": "Cutta-nah-nah",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/cutta-nah-nah.png",
+  "descripcion": "Too lazy to get a haircut, but not too lazy to slash enemies with his untidy strands.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "C",
+  "elemento": "Viento",
+  "debilidad": "Hielo",
+  "comida": "Jugos",
+  "stats": {
+   "pv": 34,
+   "fue": 28,
+   "esp": 22,
+   "def": 28,
+   "vel": 26
+  },
+  "totalStats": 138,
+  "habilidad": {
+   "nombre": "Bladed Body",
+   "descripcion": "Body deals damage toall foes who attack it."
+  },
+  "ataque": {
+   "nombre": "Double Slice",
+   "poder": "18x2 to 39x2"
+  },
+  "tecnica": {
+   "nombre": "Whirlwind",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Resigned Rush",
+   "poder": "20x7",
+   "descripcion": "Rushes into battle and spins around while slicing up his foes."
+  },
+  "lugares": [
+   "Downtown Springdale - Construction Site",
+   "Evolve Cuttah-nah at Level 20."
+  ],
+  "zonas": [
+   "Downtown Springdale"
+  ],
+  "metodos": [
+   "Evolución"
+  ],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW1-006",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 6,
+  "nombre": "Slacka-slash",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/slacka-slash.png",
+  "descripcion": "More dangerous than he looks, Slacka-slash can beat his foes with only a single slice.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "B",
+  "elemento": "Hielo",
+  "debilidad": "Fuego",
+  "comida": "Jugos",
+  "stats": {
+   "pv": 38,
+   "fue": 31,
+   "esp": 24,
+   "def": 29,
+   "vel": 30
+  },
+  "totalStats": 152,
+  "habilidad": {
+   "nombre": "Bladed Body",
+   "descripcion": "Body deals damage toall foes who attack it."
+  },
+  "ataque": {
+   "nombre": "Double Slice",
+   "poder": "18x2 to 39x2"
+  },
+  "tecnica": {
+   "nombre": "Hail",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Resigned Rush",
+   "poder": "20x7",
+   "descripcion": "Rushes into battle and spins around while slicing up his foes."
+  },
+  "lugares": [
+   "Downtown Springdale - Construction Site",
+   "Mt.Wildwood - Crank-a-kai - Red Coin"
+  ],
+  "zonas": [
+   "Downtown Springdale",
+   "Monte Wildwood"
+  ],
+  "metodos": [
+   "Crank-a-kai"
+  ],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW1-007",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 7,
+  "nombre": "Mochismo",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/mochismo.png",
+  "descripcion": "He's cute most of the time, but when he's mad, his body cracks and his manly face pops out.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "D",
+  "elemento": "Tierra",
+  "debilidad": "Viento",
+  "comida": "Onigiris",
+  "stats": {
+   "pv": 34,
+   "fue": 30,
+   "esp": 17,
+   "def": 25,
+   "vel": 21
+  },
+  "totalStats": 127,
+  "habilidad": {
+   "nombre": "Soft Skin",
+   "descripcion": "Increases own DEF ifdealt critical damage."
+  },
+  "ataque": {
+   "nombre": "Power Punch",
+   "poder": "50 to 110"
+  },
+  "tecnica": {
+   "nombre": "Pebble",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Mochi Punch",
+   "poder": "105 to 157",
+   "descripcion": "Puffs up and decks an opponent with one mean punch."
+  },
+  "lugares": [
+   "Uptown Springdale - Objects",
+   "Blossom Heights - Secret Byway",
+   "Mt.Wildwood - Crank-a-kai - Red Coin"
+  ],
+  "zonas": [
+   "Blossom Heights",
+   "Monte Wildwood",
+   "Uptown Springdale"
+  ],
+  "metodos": [
+   "Crank-a-kai"
+  ],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW1-008",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 8,
+  "nombre": "Minochi",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/minochi.png",
+  "descripcion": "When he's in love, he gets overly protective about his partner. He can make you a very jealous person.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "D",
+  "elemento": "Fuego",
+  "debilidad": "Agua",
+  "comida": "Onigiris",
+  "stats": {
+   "pv": 37,
+   "fue": 32,
+   "esp": 13,
+   "def": 28,
+   "vel": 17
+  },
+  "totalStats": 127,
+  "habilidad": {
+   "nombre": "Soft Skin",
+   "descripcion": "Increases own DEF ifdealt critical damage."
+  },
+  "ataque": {
+   "nombre": "Power Punch",
+   "poder": "50 to 110"
+  },
+  "tecnica": {
+   "nombre": "Fire",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Minochi Punch",
+   "poder": "120 to 180",
+   "descripcion": "Puffs up and decks an opponent with one mean punch."
+  },
+  "lugares": [
+   "Downtown Springdale - Springdale Business Tower"
+  ],
+  "zonas": [
+   "Downtown Springdale"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW1-009",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 9,
+  "nombre": "Helmsman",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/helmsman.png",
+  "descripcion": "A floating helmet that was worn by a famous military commander. It spends its days searching for its body—a good use of time.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "D",
+  "elemento": "Rayo",
+  "debilidad": "Tierra",
+  "comida": "Verduras",
+  "stats": {
+   "pv": 33,
+   "fue": 29,
+   "esp": 17,
+   "def": 30,
+   "vel": 19
+  },
+  "totalStats": 128,
+  "habilidad": {
+   "nombre": "Spirit Guard",
+   "descripcion": "No elemental-weaknessdamage if guarding."
+  },
+  "ataque": {
+   "nombre": "Headbutt",
+   "poder": "55 to 121"
+  },
+  "tecnica": {
+   "nombre": "Shock",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Helmsman Helm",
+   "poder": "0",
+   "descripcion": "Gives an order that raises allies' morale and DEF."
+  },
+  "lugares": [
+   "Blossom Heights - Old Mansion Attic",
+   "Blossom Heights - Trees",
+   "Infinite Inferno - 3rd Circle",
+   "Infinite Inferno - 4th Circle"
+  ],
+  "zonas": [
+   "Blossom Heights",
+   "Infinite Inferno"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW1-010",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 10,
+  "nombre": "Reuknight",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/reuknight.png",
+  "descripcion": "Helmsman and Armsman reunited. He now aspires to do what he couldn't do when he was alive— unify the country.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "A",
+  "elemento": "Rayo",
+  "debilidad": "Tierra",
+  "comida": "Verduras",
+  "stats": {
+   "pv": 36,
+   "fue": 35,
+   "esp": 23,
+   "def": 30,
+   "vel": 33
+  },
+  "totalStats": 157,
+  "habilidad": {
+   "nombre": "Spirit Guard",
+   "descripcion": "No elemental-weaknessdamage if guarding."
+  },
+  "ataque": {
+   "nombre": "Stab Storm",
+   "poder": "10x5 to 22x5"
+  },
+  "tecnica": {
+   "nombre": "Shock",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Knight's Slash",
+   "poder": "130 to 195",
+   "descripcion": "Draws a sword from his hip and strikes all his foes with one blow."
+  },
+  "lugares": [
+   "Yo-kai World - Hooligan Road",
+   "Fusion."
+  ],
+  "zonas": [
+   "Mundo Yo-kai"
+  ],
+  "metodos": [
+   "Fusión"
+  ],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW1-011",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 11,
+  "nombre": "Corptain",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/corptain.png",
+  "descripcion": "A popular leader when he was alive, Corptain leads an army of souls even after death. Now that's charisma!",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "S",
+  "elemento": "Absorción",
+  "debilidad": null,
+  "comida": "Verduras",
+  "stats": {
+   "pv": 36,
+   "fue": 38,
+   "esp": 27,
+   "def": 32,
+   "vel": 38
+  },
+  "totalStats": 171,
+  "habilidad": {
+   "nombre": "Spirit Guard",
+   "descripcion": "No elemental-weaknessdamage if guarding."
+  },
+  "ataque": {
+   "nombre": "Stab Storm",
+   "poder": "10x5 to 22x5"
+  },
+  "tecnica": {
+   "nombre": "Absorb",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Ticket to Hades",
+   "poder": "135 to 202",
+   "descripcion": "Cuts his enemies. Likely to be either critical or a miss."
+  },
+  "lugares": [
+   "Old Mansion - Side House"
+  ],
+  "zonas": [
+   "Old Mansion"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW1-012",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 12,
+  "nombre": "Blazion",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/blazion.png",
+  "descripcion": "The king of beasts with a mane of fire! This hot- blooded Yo-kai fills folks with fiery enthusiasm.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "C",
+  "elemento": "Fuego",
+  "debilidad": "Agua",
+  "comida": "Carne",
+  "stats": {
+   "pv": 30,
+   "fue": 28,
+   "esp": 27,
+   "def": 20,
+   "vel": 29
+  },
+  "totalStats": 134,
+  "habilidad": {
+   "nombre": "Blazing Spirit",
+   "descripcion": "Power increases whenan ally is defeated."
+  },
+  "ataque": {
+   "nombre": "Practiced Punch",
+   "poder": "90 to 135"
+  },
+  "tecnica": {
+   "nombre": "Blaze",
+   "poder": "50 to 110"
+  },
+  "almaTotal": {
+   "nombre": "Blazing Fist",
+   "poder": "60 to 132",
+   "descripcion": "Burns enemies with the flaming power of his fighting spirit."
+  },
+  "lugares": [
+   "Downtown Springdale - Construction Site",
+   "Infinite Inferno - 3rd Circle",
+   "Infinite Inferno - 4th Circle"
+  ],
+  "zonas": [
+   "Downtown Springdale",
+   "Infinite Inferno"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW1-013",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 13,
+  "nombre": "Quaken",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/quaken.png",
+  "descripcion": "Every step Quaken takes shakes the place...and some of those vibrations can even move your heart. Awwwwww!",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "B",
+  "elemento": "Tierra",
+  "debilidad": "Viento",
+  "comida": "Carne",
+  "stats": {
+   "pv": 30,
+   "fue": 32,
+   "esp": 28,
+   "def": 23,
+   "vel": 29
+  },
+  "totalStats": 142,
+  "habilidad": {
+   "nombre": "Courageous Spirit",
+   "descripcion": "Power increases whenan ally is defeated."
+  },
+  "ataque": {
+   "nombre": "Practiced Punch",
+   "poder": "90 to 135"
+  },
+  "tecnica": {
+   "nombre": "Rockslide",
+   "poder": "50 to 110"
+  },
+  "almaTotal": {
+   "nombre": "Earthshaker",
+   "poder": "75 to 165",
+   "descripcion": "Shakes the earth and batters opponents with massive rocks."
+  },
+  "lugares": [
+   "Uptown Springdale - Elementary School"
+  ],
+  "zonas": [
+   "Uptown Springdale"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW1-014",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 14,
+  "nombre": "Siro",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/siro.png",
+  "descripcion": "Siro brings out the best in those he Inspirits. They become shining lights for the future.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "A",
+  "elemento": "Rayo",
+  "debilidad": "Tierra",
+  "comida": "Carne",
+  "stats": {
+   "pv": 31,
+   "fue": 35,
+   "esp": 31,
+   "def": 29,
+   "vel": 38
+  },
+  "totalStats": 164,
+  "habilidad": {
+   "nombre": "Shining Spirit",
+   "descripcion": "Power increases whenan ally is defeated."
+  },
+  "ataque": {
+   "nombre": "Practiced Punch",
+   "poder": "90 to 135"
+  },
+  "tecnica": {
+   "nombre": "Lightning",
+   "poder": "50 to 110"
+  },
+  "almaTotal": {
+   "nombre": "Roaring Stance",
+   "poder": "0",
+   "descripcion": "Massively increases the STR of allies with his fierce aura."
+  },
+  "lugares": [
+   "Uptown Springdale - Bushes",
+   "Mt.Wildwood - Crank-a-kai - Red Coin"
+  ],
+  "zonas": [
+   "Monte Wildwood",
+   "Uptown Springdale"
+  ],
+  "metodos": [
+   "Crank-a-kai"
+  ],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW1-015",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 15,
+  "nombre": "Chansin",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/chansin.png",
+  "descripcion": "Once a proud warrior, Chansin threw it all away by gambling... Now his best odds are to retreat.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "C",
+  "elemento": "Fuego",
+  "debilidad": "Agua",
+  "comida": "Mariscos",
+  "stats": {
+   "pv": 31,
+   "fue": 29,
+   "esp": 24,
+   "def": 21,
+   "vel": 27
+  },
+  "totalStats": 132,
+  "habilidad": {
+   "nombre": "Gambler",
+   "descripcion": "High chance to giveand take critical strikes."
+  },
+  "ataque": {
+   "nombre": "One-Two Punch",
+   "poder": "15x2 to 33x2"
+  },
+  "tecnica": {
+   "nombre": "Fire",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Go for Broke",
+   "poder": "0",
+   "descripcion": "Boosts STR of allies by increasing their focus on the battle."
+  },
+  "lugares": [
+   "Shopper's Row - Bushes",
+   "Shopper's Row - Empty flats",
+   "Mt.Wildwood - Crank-a-kai - Red Coin",
+   "Mt.Wildwood - Crank-a-kai - Special Coin"
+  ],
+  "zonas": [
+   "Monte Wildwood",
+   "Shopper's Row"
+  ],
+  "metodos": [
+   "Crank-a-kai"
+  ],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW1-016",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 16,
+  "nombre": "Sheen",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/sheen.png",
+  "descripcion": "A Yo-kai swordsman who returned to the way of the sword when a legendary blade reignited his spirit.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "A",
+  "elemento": "Viento",
+  "debilidad": "Hielo",
+  "comida": "Mariscos",
+  "stats": {
+   "pv": 37,
+   "fue": 38,
+   "esp": 23,
+   "def": 22,
+   "vel": 37
+  },
+  "totalStats": 157,
+  "habilidad": {
+   "nombre": "Light Speed",
+   "descripcion": "High chance to dealcritical attacks."
+  },
+  "ataque": {
+   "nombre": "Lightning Slash",
+   "poder": "20x3 to 44x3"
+  },
+  "tecnica": {
+   "nombre": "Whirlwind",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Legendary Slash",
+   "poder": "155 to 232",
+   "descripcion": "Cuts one foe with the blade of justice. High critical chance."
+  },
+  "lugares": [
+   "Fusion."
+  ],
+  "zonas": [],
+  "metodos": [
+   "Fusión"
+  ],
+  "soloFusion": true
+ },
+ {
+  "_id": "YW1-017",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 17,
+  "nombre": "Snee",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/snee.png",
+  "descripcion": "Cursed by his demon blade, Snee searches the world for blood. He excels at silently sneaking up on his enemies.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "A",
+  "elemento": "Absorción",
+  "debilidad": null,
+  "comida": "Mariscos",
+  "stats": {
+   "pv": 33,
+   "fue": 36,
+   "esp": 29,
+   "def": 23,
+   "vel": 36
+  },
+  "totalStats": 157,
+  "habilidad": {
+   "nombre": "Cursed Skin",
+   "descripcion": "All stats will increasewhen Inspirited by foe."
+  },
+  "ataque": {
+   "nombre": "Lightning Slash",
+   "poder": "20x3 to 44x3"
+  },
+  "tecnica": {
+   "nombre": "Absorb",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Demonic Slash",
+   "poder": "20x7 to 30x7",
+   "descripcion": "Dices all opponents with his cursed blade."
+  },
+  "lugares": [
+   "Fusion."
+  ],
+  "zonas": [],
+  "metodos": [
+   "Fusión"
+  ],
+  "soloFusion": true
+ },
+ {
+  "_id": "YW1-018",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 18,
+  "nombre": "Gleam",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/gleam.png",
+  "descripcion": "A holy swordsman with a divine blade that cuts through evil like cheddar cheese. Could he bring about tasty world peace?",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "S",
+  "elemento": "Rayo",
+  "debilidad": "Tierra",
+  "comida": "Mariscos",
+  "stats": {
+   "pv": 33,
+   "fue": 44,
+   "esp": 25,
+   "def": 27,
+   "vel": 42
+  },
+  "totalStats": 171,
+  "habilidad": {
+   "nombre": "Light Speed",
+   "descripcion": "High chance to dealcritical attacks."
+  },
+  "ataque": {
+   "nombre": "Lightning Slash",
+   "poder": "20x3 to 44x3"
+  },
+  "tecnica": {
+   "nombre": "Shock",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Holy Slash",
+   "poder": "165 to 247",
+   "descripcion": "Slices a single enemy with his sacred sword. High critical chance."
+  },
+  "lugares": [
+   "Fusion."
+  ],
+  "zonas": [],
+  "metodos": [
+   "Fusión"
+  ],
+  "soloFusion": true
+ },
+ {
+  "_id": "YW1-J224",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 224,
+  "nombre": "Slimamander",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/slimamander.png",
+  "descripcion": "A huge, snakelike Yo-kai with three bigmouthed heads and skin thicker than an elephant's. Aim for the eye in its mouth!",
+  "tribu": "Jefe",
+  "esJefe": true,
+  "rango": null,
+  "elemento": null,
+  "debilidad": null,
+  "comida": null,
+  "stats": null,
+  "totalStats": null,
+  "habilidad": null,
+  "ataque": null,
+  "tecnica": null,
+  "almaTotal": null,
+  "lugares": [],
+  "zonas": [],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW1-J225",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 225,
+  "nombre": "Sproink",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/sproink.png",
+  "descripcion": "This middle-aged Yo-kai loves hot baths and even sneaks into hot springs after hours. He turns red and snorts fire from his nose when he's been soaking too long.",
+  "tribu": "Jefe",
+  "esJefe": true,
+  "rango": null,
+  "elemento": null,
+  "debilidad": null,
+  "comida": null,
+  "stats": null,
+  "totalStats": null,
+  "habilidad": null,
+  "ataque": null,
+  "tecnica": null,
+  "almaTotal": null,
+  "lugares": [],
+  "zonas": [],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW1-218",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 218,
+  "nombre": "Gilgaros",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/gilgaros.png",
+  "descripcion": "The strongest Oni ever born. His power is so great that it needs no explanation. None. At all. Even this is too much...",
+  "tribu": "Robusta",
+  "esJefe": false,
+  "rango": "S",
+  "elemento": "Rayo",
+  "debilidad": "Tierra",
+  "comida": "Carne",
+  "stats": {
+   "pv": 45,
+   "fue": 50,
+   "esp": 18,
+   "def": 35,
+   "vel": 40
+  },
+  "totalStats": 188,
+  "habilidad": {
+   "nombre": "Extreme Critical",
+   "descripcion": "Power of criticalattacks is high."
+  },
+  "ataque": {
+   "nombre": "Clobber",
+   "poder": "75 to 112"
+  },
+  "tecnica": {
+   "nombre": "Lightning",
+   "poder": "50 to 110"
+  },
+  "almaTotal": {
+   "nombre": "Golden Beatdown",
+   "poder": "350",
+   "descripcion": "Crushes a single foe with all the might of a legendary Oni."
+  },
+  "lugares": [
+   "Medallium."
+  ],
+  "zonas": [],
+  "metodos": [
+   "Medallium"
+  ],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW1-215",
+  "juego": "YW1",
+  "juegoNombre": "Yo-kai Watch 1",
+  "numero": 215,
+  "nombre": "Komashura",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/komashura.png",
+  "descripcion": "A legendary Komasan with the heart of a greater demon. He scorches his foes with infernal flame.",
+  "tribu": "Misteriosa",
+  "esJefe": false,
+  "rango": "S",
+  "elemento": "Fuego",
+  "debilidad": "Agua",
+  "comida": "Leche",
+  "stats": {
+   "pv": 37,
+   "fue": 25,
+   "esp": 50,
+   "def": 27,
+   "vel": 39
+  },
+  "totalStats": 178,
+  "habilidad": {
+   "nombre": "Bladed Body",
+   "descripcion": "Body deals damage toall foes who attack it."
+  },
+  "ataque": {
+   "nombre": "Practiced Punch",
+   "poder": "90 to 135"
+  },
+  "tecnica": {
+   "nombre": "Incinerate",
+   "poder": "80 to 120"
+  },
+  "almaTotal": {
+   "nombre": "Shura Shower",
+   "poder": "170 to 255",
+   "descripcion": "Broils all of his foes with fearsome flames."
+  },
+  "lugares": [
+   "Medallium."
+  ],
+  "zonas": [],
+  "metodos": [
+   "Medallium"
+  ],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-001",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 1,
+  "nombre": "Sigh-Durr",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/sigh-durr.png",
+  "descripcion": "After a lifetime of having apples shot off the top of his head, any arrow he shoots seems to find its way back to his forehead.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "E",
+  "elemento": "Tierra",
+  "debilidad": "Viento",
+  "comida": "Verduras",
+  "stats": {
+   "pv": 341,
+   "fue": 192,
+   "esp": 37,
+   "def": 54,
+   "vel": 176
+  },
+  "totalStats": 800,
+  "habilidad": {
+   "nombre": "Sharpshooter",
+   "descripcion": "Boosts own combo damage."
+  },
+  "ataque": {
+   "nombre": "Bowshot",
+   "poder": "50 to 110"
+  },
+  "tecnica": {
+   "nombre": "Pebble",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "All or Nothing Shot",
+   "poder": "93 to 93",
+   "descripcion": "He AIMS at the column in front but *sigh* may fail and hit himself...\""
+  },
+  "lugares": [
+   "Gloombell Forest"
+  ],
+  "zonas": [
+   "Gloombell Forest"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-002",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 2,
+  "nombre": "Flippit",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/flippit.png",
+  "descripcion": "Appears besides those fast asleep and flips over their pillows. If you've ever had a restless night, he's probably paid you a visit.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "E",
+  "elemento": "Tierra",
+  "debilidad": "Viento",
+  "comida": "Onigiris",
+  "stats": {
+   "pv": 374,
+   "fue": 178,
+   "esp": 43,
+   "def": 145,
+   "vel": 96
+  },
+  "totalStats": 836,
+  "habilidad": {
+   "nombre": "Antifreeze",
+   "descripcion": "Reduces Ice elemental damage taken by all allies."
+  },
+  "ataque": {
+   "nombre": "Headbutt",
+   "poder": "55 to 121"
+  },
+  "tecnica": {
+   "nombre": "Pebble",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Pillow Whump",
+   "poder": "113 to 279",
+   "descripcion": "Flips himself into the column in front, head first!\""
+  },
+  "lugares": [
+   "Blossom Heights - Brushwoods"
+  ],
+  "zonas": [
+   "Blossom Heights"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-003",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 3,
+  "nombre": "Pandle",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/pandle.png",
+  "descripcion": "A careless Yo-kai who enters battle wearing only a loincloth...and a pan on his head. Try not to take after him so much.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "E",
+  "elemento": "Fuego",
+  "debilidad": "Agua",
+  "comida": "Onigiris",
+  "stats": {
+   "pv": 290,
+   "fue": 212,
+   "esp": 38,
+   "def": 115,
+   "vel": 115
+  },
+  "totalStats": 770,
+  "habilidad": {
+   "nombre": "Careless",
+   "descripcion": "High chance to deal and receive critical strikes."
+  },
+  "ataque": {
+   "nombre": "Pesky Poke",
+   "poder": "15 to 67"
+  },
+  "tecnica": {
+   "nombre": "Fire",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Pointy Toothpick",
+   "poder": "18x5 to 18x5",
+   "descripcion": "Pokes foes in range with his beloved toothpick.\""
+  },
+  "lugares": [
+   "Blossom Heights - Tucked Away Lot"
+  ],
+  "zonas": [
+   "Blossom Heights"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-004",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 4,
+  "nombre": "Undy",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/undy.png",
+  "descripcion": "Having abandoned the pan, Undy is pretty much bare to the world. That aside, you won't ever see him wince or bruise.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "C",
+  "elemento": "Fuego",
+  "debilidad": "Agua",
+  "comida": "Onigiris",
+  "stats": {
+   "pv": 324,
+   "fue": 241,
+   "esp": 41,
+   "def": 124,
+   "vel": 134
+  },
+  "totalStats": 864,
+  "habilidad": {
+   "nombre": "Careless",
+   "descripcion": "High chance to deal and receive critical strikes."
+  },
+  "ataque": {
+   "nombre": "Pointy Pokes",
+   "poder": "12x3 to 26x3"
+  },
+  "tecnica": {
+   "nombre": "Fire",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Toothpick Rainfall",
+   "poder": "20x7 to 20x7",
+   "descripcion": "Pokes foes in range very hard with his trusty toothpick.\""
+  },
+  "lugares": [
+   "Evolution"
+  ],
+  "zonas": [],
+  "metodos": [
+   "Evolución"
+  ],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-005",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 5,
+  "nombre": "Tanbo",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/tanbo.png",
+  "descripcion": "A Yo-kai that is always first to the battle! With no clothes to slow him down, he shows up early and always has a nice tan.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "B",
+  "elemento": "Tierra",
+  "debilidad": "Viento",
+  "comida": "Onigiris",
+  "stats": {
+   "pv": 317,
+   "fue": 208,
+   "esp": 87,
+   "def": 102,
+   "vel": 125
+  },
+  "totalStats": 839,
+  "habilidad": {
+   "nombre": "Careless",
+   "descripcion": "High chance to deal and receive critical strikes."
+  },
+  "ataque": {
+   "nombre": "Pointy Pokes",
+   "poder": "12x3 to 26x3"
+  },
+  "tecnica": {
+   "nombre": "Pebble",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Gutsy Cut",
+   "poder": "155 to 232",
+   "descripcion": "Cuts the column in front confidently and incisively.\""
+  },
+  "lugares": [
+   "Harrisville - Old House by The Station"
+  ],
+  "zonas": [
+   "Harrisville"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-006",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 6,
+  "nombre": "Cutta-nah",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/cutta-nah.png",
+  "descripcion": "A lazy katana Yo-kai who can drain all of your motivation. He's strangely sharp for being so lazy.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "E",
+  "elemento": "Viento",
+  "debilidad": "Hielo",
+  "comida": "Jugos",
+  "stats": {
+   "pv": 305,
+   "fue": 212,
+   "esp": 30,
+   "def": 117,
+   "vel": 125
+  },
+  "totalStats": 789,
+  "habilidad": {
+   "nombre": "Bladed Body",
+   "descripcion": "Body deals damage to all foes who attack it."
+  },
+  "ataque": {
+   "nombre": "Double Slice",
+   "poder": "18x2 to 39x2"
+  },
+  "tecnica": {
+   "nombre": "Whirlwind",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Halfhearted Chop",
+   "poder": "20x5 to 20x5",
+   "descripcion": "Slices nearby opponents while lolling around.\""
+  },
+  "lugares": [
+   "Breezy Hills - flowers"
+  ],
+  "zonas": [
+   "Breezy Hills"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-007",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 7,
+  "nombre": "Cutta-nah-nah",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/cutta-nah-nah.png",
+  "descripcion": "Too lazy to get a haircut, but not too lazy to slash enemies with his untidy strands.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "C",
+  "elemento": "Viento",
+  "debilidad": "Hielo",
+  "comida": "Jugos",
+  "stats": {
+   "pv": 358,
+   "fue": 245,
+   "esp": 41,
+   "def": 134,
+   "vel": 124
+  },
+  "totalStats": 902,
+  "habilidad": {
+   "nombre": "Bladed Body",
+   "descripcion": "Body deals damage to all foes who attack it."
+  },
+  "ataque": {
+   "nombre": "Double Slice",
+   "poder": "18x2 to 39x2"
+  },
+  "tecnica": {
+   "nombre": "Whirlwind",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Resigned Rush",
+   "poder": "20x7 to 20x7",
+   "descripcion": "Rushes into the fray, spinning around and slicing up foes in range.\""
+  },
+  "lugares": [
+   "Evolution"
+  ],
+  "zonas": [],
+  "metodos": [
+   "Evolución"
+  ],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-008",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 8,
+  "nombre": "Slacka-slash",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/slacka-slash.png",
+  "descripcion": "More dangerous than he looks, Slacka-slash can beat his foes with only a single slice.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "B",
+  "elemento": "Hielo",
+  "debilidad": "Fuego",
+  "comida": "Jugos",
+  "stats": {
+   "pv": 371,
+   "fue": 252,
+   "esp": 45,
+   "def": 139,
+   "vel": 140
+  },
+  "totalStats": 947,
+  "habilidad": {
+   "nombre": "Bladed Body",
+   "descripcion": "Body deals damage to all foes who attack it."
+  },
+  "ataque": {
+   "nombre": "Double Slice",
+   "poder": "18x2 to 39x2"
+  },
+  "tecnica": {
+   "nombre": "Hail",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Phantom Smash",
+   "poder": "155 to 232",
+   "descripcion": "Somehow manages to slice the column in front whilst lolling around.\""
+  },
+  "lugares": [
+   "Breezy Hills - Garbages"
+  ],
+  "zonas": [
+   "Breezy Hills"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-009",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 9,
+  "nombre": "Brushido",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/brushido.png",
+  "descripcion": "A foot soldier who loves cleaning. His spotless reputation means he's sure to be a shogun someday.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "E",
+  "elemento": "Hielo",
+  "debilidad": "Fuego",
+  "comida": "Dulces",
+  "stats": {
+   "pv": 284,
+   "fue": 190,
+   "esp": 37,
+   "def": 112,
+   "vel": 132
+  },
+  "totalStats": 755,
+  "habilidad": {
+   "nombre": "Spring Clean",
+   "descripcion": "Sometimes purifies adjacent allies."
+  },
+  "ataque": {
+   "nombre": "Pesky Poke",
+   "poder": "15 to 67"
+  },
+  "tecnica": {
+   "nombre": "Hail",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Cleaning Circle",
+   "poder": "0",
+   "descripcion": "Purifies all allies with a thorough scrubbing from his deck brush.\""
+  },
+  "lugares": [
+   "Uptown Springdale - Under cars"
+  ],
+  "zonas": [
+   "Uptown Springdale"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-010",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 10,
+  "nombre": "Washogun",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/washogun.png",
+  "descripcion": "A neat-freak shogun who has been known to make heads roll if an underling so much as smudges his helmet.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "B",
+  "elemento": "Hielo",
+  "debilidad": "Fuego",
+  "comida": "Dulces",
+  "stats": {
+   "pv": 348,
+   "fue": 221,
+   "esp": 56,
+   "def": 148,
+   "vel": 149
+  },
+  "totalStats": 922,
+  "habilidad": {
+   "nombre": "Spring Clean",
+   "descripcion": "Sometimes purifies adjacent allies."
+  },
+  "ataque": {
+   "nombre": "Spraygun",
+   "poder": "100 to 150"
+  },
+  "tecnica": {
+   "nombre": "Frost",
+   "poder": "50 to 110"
+  },
+  "almaTotal": {
+   "nombre": "Spray Care",
+   "poder": "70 to 70",
+   "descripcion": "Restores HP and purifies all allies with strong disinfectant spray.\""
+  },
+  "lugares": [
+   "Evolution"
+  ],
+  "zonas": [],
+  "metodos": [
+   "Evolución"
+  ],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-011",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 11,
+  "nombre": "Lie-in",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/lie-in.png",
+  "descripcion": "A laid-back lion who wants to be a mighty warrior but tends to prioritize nap time over sword practice.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "E",
+  "elemento": "Hielo",
+  "debilidad": "Fuego",
+  "comida": "Comida china",
+  "stats": {
+   "pv": 288,
+   "fue": 183,
+   "esp": 44,
+   "def": 110,
+   "vel": 119
+  },
+  "totalStats": 744,
+  "habilidad": {
+   "nombre": "Hard Worker",
+   "descripcion": "Receives more experience points."
+  },
+  "ataque": {
+   "nombre": "Punch",
+   "poder": "15 to 67"
+  },
+  "tecnica": {
+   "nombre": "Hail",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Paws 'n' Claws",
+   "poder": "16x5 to 16x5",
+   "descripcion": "Serves up a serious beating to foes in range with his bare hands.\""
+  },
+  "lugares": [
+   "Jumbo Slider"
+  ],
+  "zonas": [
+   "Jumbo Slider"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-012",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 12,
+  "nombre": "Lie-in Heart",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/lie-in_heart.png",
+  "descripcion": "A lion who's realized his full potential. He always waits for the perfect moment before striking.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "A",
+  "elemento": "Hielo",
+  "debilidad": "Fuego",
+  "comida": "Comida china",
+  "stats": {
+   "pv": 419,
+   "fue": 361,
+   "esp": 43,
+   "def": 148,
+   "vel": 250
+  },
+  "totalStats": 1221,
+  "habilidad": {
+   "nombre": "Lie-in Wait",
+   "descripcion": "Doesn't take an action for one to two turns."
+  },
+  "ataque": {
+   "nombre": "Lightning Slash",
+   "poder": "20x3 to 44x3"
+  },
+  "tecnica": {
+   "nombre": "Frost",
+   "poder": "50 to 110"
+  },
+  "almaTotal": {
+   "nombre": "Lion Blade",
+   "poder": "28x8 to 28x8",
+   "descripcion": "Waits for the perfect moment before cutting foes with his sword.\""
+  },
+  "lugares": [
+   "Evolution"
+  ],
+  "zonas": [],
+  "metodos": [
+   "Evolución"
+  ],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-013",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 13,
+  "nombre": "Hissfit",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/hissfit.png",
+  "descripcion": "This foul-tempered fellow stamps his feet constantly, making it hard to take him seriously.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "E",
+  "elemento": "Fuego",
+  "debilidad": "Agua",
+  "comida": "Carne",
+  "stats": {
+   "pv": 305,
+   "fue": 200,
+   "esp": 44,
+   "def": 116,
+   "vel": 120
+  },
+  "totalStats": 785,
+  "habilidad": {
+   "nombre": "Annoyance",
+   "descripcion": "May attack an ally."
+  },
+  "ataque": {
+   "nombre": "Double Slice",
+   "poder": "18x2 to 39x2"
+  },
+  "tecnica": {
+   "nombre": "Fire",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Angry Cross Cut",
+   "poder": "18x5 to 18x5",
+   "descripcion": "In a rage, he waves his sword around and strikes foes within range.\""
+  },
+  "lugares": [
+   "Mt. Wildwood - Abandoned Tunnel"
+  ],
+  "zonas": [
+   "Monte Wildwood"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-014",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 14,
+  "nombre": "Zerberker",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/zerberker.png",
+  "descripcion": "Legend has it that this Yo-kai leveled an entire village with one tantrum. You'll explode with rage if he's around.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "A",
+  "elemento": "Fuego",
+  "debilidad": "Agua",
+  "comida": "Carne",
+  "stats": {
+   "pv": 402,
+   "fue": 310,
+   "esp": 50,
+   "def": 135,
+   "vel": 140
+  },
+  "totalStats": 1037,
+  "habilidad": {
+   "nombre": "Annoyance",
+   "descripcion": "May attack an ally."
+  },
+  "ataque": {
+   "nombre": "Lightning Slash",
+   "poder": "20x3 to 44x3"
+  },
+  "tecnica": {
+   "nombre": "Fire",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Zerberker Slash",
+   "poder": "20x10 to 20x10",
+   "descripcion": "Goes nuts with his cutters and slashes foes within range.\""
+  },
+  "lugares": [
+   "Fusion."
+  ],
+  "zonas": [],
+  "metodos": [
+   "Fusión"
+  ],
+  "soloFusion": true
+ },
+ {
+  "_id": "YW3-015",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 15,
+  "nombre": "Snartle",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/snartle.png",
+  "descripcion": "This Yo-kai visits homes asking, \"Any brats here?\" It's a way of scaring kids into behaving well. Kind of like a reverse Santa.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "S",
+  "elemento": "Hielo",
+  "debilidad": "Fuego",
+  "comida": "Carne",
+  "stats": {
+   "pv": 457,
+   "fue": 243,
+   "esp": 54,
+   "def": 158,
+   "vel": 163
+  },
+  "totalStats": 1075,
+  "habilidad": {
+   "nombre": "Sword Hunting",
+   "descripcion": "Power increases each time a foe is defeated."
+  },
+  "ataque": {
+   "nombre": "Lightning Slash",
+   "poder": "20x3 to 44x3"
+  },
+  "tecnica": {
+   "nombre": "Frost",
+   "poder": "50 to 110"
+  },
+  "almaTotal": {
+   "nombre": "For Naughty Brats",
+   "poder": "22x10 to 22x10",
+   "descripcion": "Goes nuts with his cutters and slashes foes within range.\""
+  },
+  "lugares": [
+   "Jaywalk"
+  ],
+  "zonas": [
+   "Jaywalk"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-016",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 16,
+  "nombre": "Brutle",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/brutle.png",
+  "descripcion": "Snartle's mask has slipped to reveal his true nature! Now he attacks all kids, regardless of whether they've been good or bad.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "S",
+  "elemento": "Hielo",
+  "debilidad": "Fuego",
+  "comida": "Carne",
+  "stats": {
+   "pv": 443,
+   "fue": 401,
+   "esp": 143,
+   "def": 108,
+   "vel": 100
+  },
+  "totalStats": 1195,
+  "habilidad": {
+   "nombre": "Tunnel Vision",
+   "descripcion": "Can only attack the Yo-kai in front of itself."
+  },
+  "ataque": {
+   "nombre": "Lightning Slash",
+   "poder": "20x3 to 44x3"
+  },
+  "tecnica": {
+   "nombre": "Frost",
+   "poder": "50 to 110"
+  },
+  "almaTotal": {
+   "nombre": "Fearful Fiesta",
+   "poder": "95 to 95",
+   "descripcion": "Brutalizes the column in front, and turns tiles into red hot magma!\""
+  },
+  "lugares": [
+   "Fusion."
+  ],
+  "zonas": [],
+  "metodos": [
+   "Fusión"
+  ],
+  "soloFusion": true
+ },
+ {
+  "_id": "YW3-017",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 17,
+  "nombre": "Mochismo",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/mochismo.png",
+  "descripcion": "He's cute most of the time, but when he's mad, his body cracks and his manly face pops out.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "D",
+  "elemento": "Tierra",
+  "debilidad": "Viento",
+  "comida": "Onigiris",
+  "stats": {
+   "pv": 433,
+   "fue": 228,
+   "esp": 45,
+   "def": 120,
+   "vel": 58
+  },
+  "totalStats": 884,
+  "habilidad": {
+   "nombre": "Soft Skin",
+   "descripcion": "Greatly increases own DEF if dealt critical damage."
+  },
+  "ataque": {
+   "nombre": "Power Punch",
+   "poder": "50 to 110"
+  },
+  "tecnica": {
+   "nombre": "Pebble",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Mochi Punch",
+   "poder": "105 to 157",
+   "descripcion": "Puffs up and decks the column in front with one mean punch.\""
+  },
+  "lugares": [
+   "Springdale Elementary"
+  ],
+  "zonas": [
+   "Springdale Elementary"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-018",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 18,
+  "nombre": "Minochi",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/minochi.png",
+  "descripcion": "When he's in love, he gets overly protective of his partner. He can make you a very jealous person.",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "D",
+  "elemento": "Fuego",
+  "debilidad": "Agua",
+  "comida": "Onigiris",
+  "stats": {
+   "pv": 382,
+   "fue": 210,
+   "esp": 75,
+   "def": 142,
+   "vel": 40
+  },
+  "totalStats": 849,
+  "habilidad": {
+   "nombre": "Elasticity",
+   "descripcion": "Boosts SPR and STR based on how high DEF is."
+  },
+  "ataque": {
+   "nombre": "Power Punch",
+   "poder": "50 to 110"
+  },
+  "tecnica": {
+   "nombre": "Fire",
+   "poder": "20 to 90"
+  },
+  "almaTotal": {
+   "nombre": "Minochi Punch",
+   "poder": "120 to 180",
+   "descripcion": "Puffs up and decks the column in front with one mean punch.\""
+  },
+  "lugares": [
+   "Shopper's Row - Shopping Street Narrows"
+  ],
+  "zonas": [
+   "Shopper's Row"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-J699",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 699,
+  "nombre": "Junkernaut",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/junkernaut.png",
+  "descripcion": "The minor grievances of various items sent to be scrapped have come together to form a rampaging Yo-kai, intent on wreaking havoc on the wasteful society that led to its creation.",
+  "tribu": "Jefe",
+  "esJefe": true,
+  "rango": null,
+  "elemento": null,
+  "debilidad": null,
+  "comida": null,
+  "stats": null,
+  "totalStats": null,
+  "habilidad": null,
+  "ataque": null,
+  "tecnica": null,
+  "almaTotal": null,
+  "lugares": [],
+  "zonas": [],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-J700",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 700,
+  "nombre": "Supermanager",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/supermanager.png",
+  "descripcion": "This zombie has gone straight and is running a supermarket in the human realm. The compensation payouts to shoppers attacked by his zombie staff is killing profits, though...",
+  "tribu": "Jefe",
+  "esJefe": true,
+  "rango": null,
+  "elemento": null,
+  "debilidad": null,
+  "comida": null,
+  "stats": null,
+  "totalStats": null,
+  "habilidad": null,
+  "ataque": null,
+  "tecnica": null,
+  "almaTotal": null,
+  "lugares": [],
+  "zonas": [],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-021",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 21,
+  "nombre": "Snortlehog",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/snortlehog.png",
+  "descripcion": "Someone made the mistake of wakin' the bacon, and he's absolutely furious about it!",
+  "tribu": "Valiente",
+  "esJefe": false,
+  "rango": "B",
+  "elemento": "Fuego",
+  "debilidad": "Agua",
+  "comida": "Curry",
+  "stats": {
+   "pv": 479,
+   "fue": 289,
+   "esp": 51,
+   "def": 146,
+   "vel": 49
+  },
+  "totalStats": 1014,
+  "habilidad": {
+   "nombre": "Extreme Critical",
+   "descripcion": "Boosts critical damage."
+  },
+  "ataque": {
+   "nombre": "Double Slice",
+   "poder": "18x2 to 39x2"
+  },
+  "tecnica": {
+   "nombre": "Blaze",
+   "poder": "50 to 110"
+  },
+  "almaTotal": {
+   "nombre": "Hog Wild",
+   "poder": "30x5 to 30x5",
+   "descripcion": "A battle hardened blaze of blows that strikes foes within range.\""
+  },
+  "lugares": [
+   "Fusion."
+  ],
+  "zonas": [],
+  "metodos": [
+   "Fusión"
+  ],
+  "soloFusion": true
+ },
+ {
+  "_id": "YW3-689",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 689,
+  "nombre": "Infinite Enma",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/infinite_enma.png",
+  "descripcion": "With mastery over space and time, Enma now has the power to control past and future, to create a world free of errors.",
+  "tribu": "Enma",
+  "esJefe": false,
+  "rango": "S",
+  "elemento": "Rayo",
+  "debilidad": null,
+  "comida": "Tempura",
+  "stats": {
+   "pv": 455,
+   "fue": 204,
+   "esp": 272,
+   "def": 205,
+   "vel": 300
+  },
+  "totalStats": 1436,
+  "habilidad": {
+   "nombre": "Infinite Undoing",
+   "descripcion": "Resets enemy's move timer when attacking them."
+  },
+  "ataque": {
+   "nombre": "Stab Storm",
+   "poder": "10x5 to 22x5"
+  },
+  "tecnica": {
+   "nombre": "Voltage",
+   "poder": "80 to 120"
+  },
+  "almaTotal": {
+   "nombre": "Space-Time Surge",
+   "poder": "30 to 45",
+   "descripcion": "Bends time and space to damage all foes and hold them in place!\""
+  },
+  "lugares": [
+   "Enma Palace"
+  ],
+  "zonas": [
+   "Enma Palace"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ },
+ {
+  "_id": "YW3-688",
+  "juego": "YW3",
+  "juegoNombre": "Yo-kai Watch 3",
+  "numero": 688,
+  "nombre": "Solar Enma",
+  "imagen": "https://res.cloudinary.com/dcrcweea8/image/upload/v1549117449/Yokai/yokais/solar_enma.png",
+  "descripcion": "With mastery over the sun, Enma now has the power to smite evildoers from the face of the earth.",
+  "tribu": "Enma",
+  "esJefe": false,
+  "rango": "S",
+  "elemento": "Fuego",
+  "debilidad": null,
+  "comida": "Sushi",
+  "stats": {
+   "pv": 470,
+   "fue": 248,
+   "esp": 248,
+   "def": 210,
+   "vel": 210
+  },
+  "totalStats": 1386,
+  "habilidad": {
+   "nombre": "Blaze Of Glory",
+   "descripcion": "Sets the target tile ablaze when using Techniques."
+  },
+  "ataque": {
+   "nombre": "Lightning Slash",
+   "poder": "20x3 to 44x3"
+  },
+  "tecnica": {
+   "nombre": "Incinerate",
+   "poder": "80 to 120"
+  },
+  "almaTotal": {
+   "nombre": "Solar Slam",
+   "poder": "160 to 240",
+   "descripcion": "Produces a giant sun and drops it on the heads of foes in range.\""
+  },
+  "lugares": [
+   "Enma Palace"
+  ],
+  "zonas": [
+   "Enma Palace"
+  ],
+  "metodos": [],
+  "soloFusion": false
+ }
+]
